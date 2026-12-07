@@ -197,6 +197,16 @@ main h2 {
   outline: none;
   border-color: var(--link-color);
 }
+.place-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.place-card {
+  flex: 1 1 240px;
+}
+
 footer {
   text-align: center;
   padding: 2rem;
